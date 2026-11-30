@@ -34,3 +34,7 @@ body {
   border: 1px solid #000000;
   break-inside: avoid;
 }
+
+.tabla {
+  scale: 0.93;
+}
